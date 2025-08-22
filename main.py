@@ -2,7 +2,7 @@ from fastapi import FastAPI
 from pydantic import BaseModel
 from llm import get_ai_response
 
-app = FastAPI()
+app = FastAPI(title="보증사고 위험률 설명 API")
 
 class Query(BaseModel):
     question: str
