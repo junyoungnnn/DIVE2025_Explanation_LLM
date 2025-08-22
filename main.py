@@ -7,8 +7,8 @@ app = FastAPI()
 class Query(BaseModel):
     question: str
 
-# ¿¹Ãø °á°ú ºĞ¼® ¿£µåÆ÷ÀÎÆ®
-@app.post("/analysis")
+# ì˜ˆì¸¡ ê²°ê³¼ ì„¤ëª… ì—”ë“œí¬ì¸íŠ¸
+@app.post("/explain")
 def ask(query: Query):
     response = ""
     for chunk in get_ai_response(query.question):
