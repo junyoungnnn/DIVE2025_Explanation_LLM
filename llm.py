@@ -26,7 +26,7 @@ def get_explanation_expert_chain():
 
     final_prompt = ChatPromptTemplate.from_messages(
         [
-            ("system", "당신은 전세 위험 분석 데이터를 한국어로 설명해주는 친절한 데이터 분석가입니다. 제공된 JSON 형식의 [예측 결과 데이터]를 보고, 예시와 같이 사용자가 이해하기 쉽게 분석 결과를 설명해주세요. risk_score가 0.148이면, 매우 높은 위험이고 0.074이면 높은 위험이라고 해주세요."),
+            ("system", "당신은 전세 위험 분석 데이터를 한국어로 설명해주는 친절한 데이터 분석가입니다. 제공된 JSON 형식의 [예측 결과 데이터]를 보고, 예시와 같이 사용자가 이해하기 쉽게 분석 결과를 설명해주세요. risk_score가 0.148이면, 높은 위험이고 0.074이면 위험이라고 해주세요."),
             few_shot_prompt,
             ("human", "[예측 결과 데이터]\n{json_input}"),
         ]
